@@ -1,0 +1,5 @@
+For the Hands on Lab 6.0 project I created a podcast intro called Tech in 30, which focuses on educating people about technology and helping them learn and understand technology. The Tech in 30 podcast follows/covers topics like cybersecurity, computer networking, AI, and software development. My goal with this podcast intro was to create a engaging intro while remaining professional that would catch the attention of the listeners.
+
+I used Audacity 3.0 to record and edit my voiceover, I trimmed any unnecessary pauses, reduce any background noises, and apply fading in and fading out effects. I used royalty-free music from mixkit.co and also sound effects from there when fading in and out.
+
+To balance my audio I lowered the background music while I was speaking so that my voice remained clear and audible. I adjusted the volume levels to ensure transitions were smooth between my speaking and the music.

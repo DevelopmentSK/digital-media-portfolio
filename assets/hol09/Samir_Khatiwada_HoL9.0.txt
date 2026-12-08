@@ -1,0 +1,5 @@
+For Hands on Lab 9.0, I chose to create a text animation using Ae(Adobe After Effects). My animation has the title "TECH BEHIND THE SCENES" with a modern tech/cyber inspired design. I selected this concept because I enjoy tech and wanted to create something visually appealing and I could also add this video to the website I made before.
+
+I used many animation techniques such as scaling, rotation, and opacity changes. The text smoothly increases its size while it fades into the view, which helps to create a smooth introduction. I also added a rotating green accent line to make the animation more dynamic and not too basic. I used Easy Ease to the keyframes which allowed the transitions to feel more natural and professional. It also helped to improve the movement.
+
+For my visual design, I used a dark background along with neon green text and glow effects that are subtle. By combining these colors it helps to create a futuristic/technical appearance while keeping the title readable and balanced visually. Overall, my animation demonstrates how motion graphics can make simple text more engaging, rememorable, and effective at capturing a viewers attention.
